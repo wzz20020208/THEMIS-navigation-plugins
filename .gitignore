@@ -1,0 +1,20 @@
+# Build artifacts
+build/
+install/
+log/
+
+# IDE
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.pyc
+
+# ROS
+*.bag
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
